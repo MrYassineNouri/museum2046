@@ -1,0 +1,60 @@
+// Traductions françaises du contenu du musée (même ordre que decades.js).
+export const fr = {
+  '2006-2015': {
+    title: 'Un monde connecté',
+    room: 'RÉSEAUX & NOUVELLES FENÊTRES',
+    envName: 'Le Réseau Néon',
+    envTagline: 'Une ville nocturne tissée de lumière — chaque tour est un nœud, chaque faisceau un message.',
+    summary: 'Un ordinateur de poche, de nouvelles particules, un atterrissage sur une comète et le premier murmure des ondes gravitationnelles ont changé notre regard sur nous-mêmes.',
+    events: [
+      { title: 'Un nouveau genre de téléphone', place: 'Keynote Macworld · San Francisco, Californie', description: 'Steve Jobs présente le premier iPhone au Macworld. Son écran multitouch réunit un téléphone, un baladeur et un navigateur internet dans un appareil de poche, et change notre façon d’emporter le web.' },
+      { title: 'Le LHC reçoit son premier faisceau', place: 'CERN · Genève, Suisse', description: 'Le Grand collisionneur de hadrons fait circuler son premier faisceau sur ses 27 kilomètres. Des années d’ingénierie internationale ouvrent un nouvel instrument pour sonder la structure de la matière.' },
+      { title: 'Kepler commence à compter les mondes', place: 'Cap Canaveral · Floride, États-Unis', description: 'La NASA lance le télescope Kepler pour observer les étoiles qui faiblissent au passage d’une planète. Il révèle qu’il y a plus de planètes que d’étoiles dans notre galaxie.' },
+      { title: 'Le boson de Higgs', place: 'CERN · Genève, Suisse', description: 'ATLAS et CMS annoncent une nouvelle particule compatible avec le boson de Higgs. Sa découverte confirme une pièce essentielle du Modèle standard après des décennies de recherche.' },
+      { title: 'Premier atterrissage sur une comète', place: 'Comète 67P · opérations à Darmstadt, Allemagne', description: 'L’atterrisseur Philae de l’Agence spatiale européenne se pose sur la comète 67P/Tchourioumov-Guérassimenko : une première. La carte indique l’équipe au sol ; l’atterrissage, lui, a eu lieu dans l’espace lointain.' },
+      { title: 'Une ride dans l’espace-temps', place: 'Observatoires LIGO · Washington & Louisiane, États-Unis', description: 'Les deux détecteurs LIGO enregistrent la première détection directe d’ondes gravitationnelles, produites par la fusion de deux trous noirs. Une nouvelle façon d’observer l’univers.' },
+      { title: 'L’Accord de Paris sur le climat', place: 'COP21 · Paris, France', description: 'Presque toutes les nations adoptent l’Accord de Paris, un cadre commun pour limiter le réchauffement et renforcer l’action climatique. Un jalon de la coopération internationale.' },
+    ],
+  },
+  '2016-2025': {
+    title: 'Voir l’invisible',
+    room: 'VIVANT & FRONTIÈRES COSMIQUES',
+    envName: 'L’Observatoire Cosmique',
+    envTagline: 'Une plateforme flottante sous une nébuleuse vivante, où les télescopes écoutent et les molécules brillent.',
+    summary: 'Un télescope à l’échelle de la Terre, de nouveaux médicaments, un génome complet et une mission vers une lune-océan ont repoussé les limites de ce que l’on peut voir et soigner.',
+    events: [
+      { title: 'Un trou noir en image', place: 'Event Horizon Telescope · réseau mondial d’observatoires', description: 'Huit radiotélescopes travaillent ensemble comme un instrument de la taille de la Terre et produisent la première image de l’ombre d’un trou noir, M87*. Chaque épingle marque un observatoire.' },
+      { title: 'Un message qui aide à guérir', place: 'Autorisations · Londres & Silver Spring', description: 'Après des décennies de recherche, les vaccins à ARN messager sont autorisés en urgence contre la COVID-19. La plateforme montre comment des instructions génétiques entraînent la réponse immunitaire.' },
+      { title: 'Les protéines, prédites', place: 'Google DeepMind · Londres, Royaume-Uni', description: 'AlphaFold prédit la structure des protéines avec une précision proche du laboratoire, résolvant un défi vieux de 50 ans. Ce travail est récompensé par le prix Nobel de chimie 2024.' },
+      { title: 'Premier vol sur une autre planète', place: 'Cratère Jezero, Mars · piloté depuis le JPL, Pasadena', description: 'L’hélicoptère Ingenuity de la NASA réalise le premier vol motorisé et contrôlé sur une autre planète. Prévu pour cinq vols, il en accomplit soixante-douze dans l’air ténu de Mars.' },
+      { title: 'Les premières images de Webb', place: 'NASA Goddard · Greenbelt, Maryland', description: 'La NASA, l’ESA et l’ASC publient les premières images en couleur du télescope James Webb : galaxies lointaines et détails cachés de la formation des étoiles, révélés en infrarouge.' },
+      { title: 'Le génome humain complet', place: 'Consortium T2T · Santa Cruz, Californie', description: 'Le consortium Telomere-to-Telomere publie la première séquence complète et sans trou du génome humain, comblant les régions manquantes des références précédentes.' },
+      { title: 'CRISPR arrive à l’hôpital', place: 'Autorisations · Royaume-Uni & États-Unis', description: 'Le Royaume-Uni et les États-Unis approuvent la première thérapie basée sur CRISPR contre la drépanocytose. L’édition du génome passe du laboratoire au traitement des patients.' },
+      { title: 'Europa Clipper prend la route', place: 'Centre spatial Kennedy · Floride', description: 'La sonde Europa Clipper s’envole vers Europe, lune de Jupiter, pour savoir si ce monde glacé réunit des conditions favorables à la vie. La mission est encore en route.' },
+    ],
+  },
+  '2026-2035': {
+    title: 'Un monde réparé',
+    room: 'FUTURS POSSIBLES · SPÉCULATIF',
+    envName: 'Le Jardin Solarpunk',
+    envTagline: 'Des collines vertes à l’heure dorée, des éoliennes qui tournent, un pollen de lumière porté par le vent.',
+    summary: 'Un atlas de scénarios face aux défis communs. Chaque scène et chaque épingle sont imaginées : ni prédiction, ni réussite réelle.',
+    events: [
+      { title: 'L’énergie partagée localement', place: 'Scénario · Nairobi, Kenya · épingle illustrative', description: 'Et si les quartiers partageaient une énergie renouvelable grâce à des micro-réseaux résilients ? Ce scénario fictif explore la coopération et l’accès à l’énergie. Ce n’est ni un fait, ni une prédiction.' },
+      { title: 'Un atlas vivant du climat', place: 'Scénario · Cairns, Australie · épingle illustrative', description: 'Imaginez un atlas ouvert qui aide les communautés côtières à suivre la santé des récifs. Scénario imaginé ; l’épingle est illustrative.' },
+      { title: 'La science à portée de main', place: 'Scénario · Accra, Ghana · épingle illustrative', description: 'Des laboratoires partagés et des outils publics pourraient-ils rendre la découverte accessible partout ? Ces communs d’Accra sont fictifs.' },
+    ],
+  },
+  '2036-2046': {
+    title: 'Le prochain horizon',
+    room: 'FUTURS POSSIBLES · SPÉCULATIF',
+    envName: 'La Mer de l’Horizon',
+    envTagline: 'Un océan ambré au coucher du soleil, où des archives de cristal sortent de l’eau.',
+    summary: 'Une invitation à imaginer ce que l’humanité pourrait bâtir ensemble d’ici 2046. Toutes les scènes de cette salle sont fictives.',
+    events: [
+      { title: 'Des paysages restaurés', place: 'Scénario · Kinshasa, RD Congo · épingle illustrative', description: 'Et si villes et habitats sauvages étaient reliés par des corridors conçus avec les communautés ? Une invitation au débat, pas une prévision.' },
+      { title: 'Un océan en commun', place: 'Scénario · Koror, Palaos · épingle illustrative', description: 'Imaginez un réseau international qui étudie et protège la haute mer. Scène spéculative : aucune station réelle.' },
+      { title: 'Le savoir pour tous', place: 'Scénario · Addis-Abeba, Éthiopie · épingle illustrative', description: 'Imaginez une archive mondiale où chacun apprend de la recherche ouverte et partage ses savoirs locaux. Un futur possible, pas une institution réelle.' },
+    ],
+  },
+};
